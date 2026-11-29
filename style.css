@@ -481,6 +481,12 @@ section[id]{scroll-margin-top:112px!important}
 .technical-grid p strong{color:#fff}
 .technical-grid code{color:#9ceaff;background:#17253a;padding:2px 4px;border-radius:3px}
 .technical-footnote{margin:14px 0 0;color:#9daec4;font:11px/1.8 'Inter',sans-serif}
+.evidence-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:16px 0 10px}
+.evidence-grid>div{padding:15px 12px;background:linear-gradient(145deg,#17243a,#101a2a);border:1px solid #355174;border-radius:9px;min-width:0}
+.evidence-grid strong{display:block;color:#fff;font:800 clamp(20px,2.5vw,29px) 'Manrope',sans-serif;letter-spacing:-1px}
+.evidence-grid span{display:block;color:#a9bfd5;font:700 9px/1.5 'Inter',sans-serif;letter-spacing:.6px;margin-top:6px}
+.evidence-note{margin:10px 0;color:#c2cee0;font:11px/1.8 'Inter',sans-serif}
+@media(max-width:700px){.evidence-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.evidence-grid>div{padding:12px}}
 .specialization-block{margin-top:52px}
 .specialization-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin:24px 0 28px}
 .specialization-card{padding:22px;background:linear-gradient(145deg,#171d2b,#101522);border:1px solid #34445f;border-radius:12px;min-height:170px}
