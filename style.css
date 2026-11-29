@@ -469,3 +469,22 @@ section[id]{scroll-margin-top:112px!important}
     padding:5px 0!important;
   }
 }
+
+
+/* Supervisor feedback additions — retain the existing dark blue/cyan portfolio system */
+.technical-notes{margin-top:22px;padding:20px;background:linear-gradient(145deg,#121a2b,#101522);border:1px solid #30415e;border-radius:12px;color:#d4dbea}
+.technical-notes .breakdown-heading{color:#55dfff;border-color:#30415e;margin-bottom:15px}
+.technical-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.technical-grid article{padding:16px;background:#0d1421;border:1px solid #293b56;border-radius:9px;min-width:0}
+.technical-grid h4{margin:0 0 9px;color:#55dfff;font:800 10px 'Inter',sans-serif;letter-spacing:1px}
+.technical-grid p{margin:7px 0;color:#c1cada;font:12px/1.8 'Inter',sans-serif}
+.technical-grid p strong{color:#fff}
+.technical-grid code{color:#9ceaff;background:#17253a;padding:2px 4px;border-radius:3px}
+.technical-footnote{margin:14px 0 0;color:#9daec4;font:11px/1.8 'Inter',sans-serif}
+.specialization-block{margin-top:52px}
+.specialization-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin:24px 0 28px}
+.specialization-card{padding:22px;background:linear-gradient(145deg,#171d2b,#101522);border:1px solid #34445f;border-radius:12px;min-height:170px}
+.specialization-card>span{color:#55dfff;font:800 9px 'Inter',sans-serif;letter-spacing:1px}
+.specialization-card h4{color:#fff;font:800 19px/1.3 'Manrope',sans-serif;margin:18px 0 9px}
+.specialization-card p{color:#b9c4d5;font:12px/1.8 'Inter',sans-serif;margin:0}
+@media(max-width:700px){.technical-notes{padding:14px}.technical-grid,.specialization-grid{grid-template-columns:1fr}.technical-grid article{padding:14px}.specialization-card{min-height:0}}
