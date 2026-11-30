@@ -494,3 +494,31 @@ section[id]{scroll-margin-top:112px!important}
 .specialization-card h4{color:#fff;font:800 19px/1.3 'Manrope',sans-serif;margin:18px 0 9px}
 .specialization-card p{color:#b9c4d5;font:12px/1.8 'Inter',sans-serif;margin:0}
 @media(max-width:700px){.technical-notes{padding:14px}.technical-grid,.specialization-grid{grid-template-columns:1fr}.technical-grid article{padding:14px}.specialization-card{min-height:0}}
+
+
+/* Grouped navigation — existing sections remain available in compact dropdowns */
+.nav-links{gap:clamp(8px,1.2vw,16px);flex-wrap:nowrap}
+.nav-home,.nav-group-trigger{font:700 10px var(--body);letter-spacing:1px;color:#d7d7eb;text-decoration:none;background:none;border:0;padding:12px 4px;cursor:pointer;white-space:nowrap}
+.nav-group{position:relative}
+.nav-group-trigger span{color:var(--cyan);margin-left:4px}
+.nav-dropdown{display:none;position:absolute;top:100%;left:0;min-width:205px;padding:9px;background:#111326;border:1px solid var(--line);border-radius:9px;box-shadow:0 16px 40px #0008;z-index:300}
+.nav-group:hover .nav-dropdown,.nav-group:focus-within .nav-dropdown,.nav-group.open .nav-dropdown{display:grid}
+.nav-dropdown a{padding:11px 12px!important;border-radius:5px;font-size:10px!important;color:#d7d7eb!important;white-space:nowrap}
+.nav-dropdown a:hover{background:#242044;color:var(--lime)!important}
+.theme-control{display:flex;align-items:center;gap:7px;color:#aaaac6;font:700 9px var(--body);letter-spacing:1px;white-space:nowrap}
+.theme-control select{background:#17172f;color:#fff;border:1px solid #45406a;border-radius:6px;padding:8px 9px;font:600 10px var(--body)}
+/* Accessible light theme; dark remains the default */
+html[data-theme="light"] body{background:#f4f6fb!important;color:#172033!important}
+html[data-theme="light"] .site-header{background:rgba(248,250,255,.94)!important;border-color:#d9deea!important}
+html[data-theme="light"] .brand,html[data-theme="light"] .nav-home,html[data-theme="light"] .nav-group-trigger{color:#172033!important}
+html[data-theme="light"] .theme-control{color:#526078}
+html[data-theme="light"] .theme-control select,html[data-theme="light"] .nav-dropdown{background:#fff;color:#172033;border-color:#d5dbea}
+html[data-theme="light"] .nav-dropdown a{color:#26334b!important}
+html[data-theme="light"] .nav-dropdown a:hover{background:#edf1fa;color:#5140a5!important}
+html[data-theme="light"] .about,html[data-theme="light"] .work,html[data-theme="light"] .toolkit,html[data-theme="light"] .journey,html[data-theme="light"] .contact{background:#f4f6fb!important;color:#172033!important}
+html[data-theme="light"] .section-title,html[data-theme="light"] .project-info h3,html[data-theme="light"] .principles h3,html[data-theme="light"] .focus-copy h3,html[data-theme="light"] .contact h2{color:#172033!important}
+html[data-theme="light"] .about-text p,html[data-theme="light"] .work-heading>p,html[data-theme="light"] .project-info>p,html[data-theme="light"] .focus-copy p,html[data-theme="light"] .toolkit-intro,html[data-theme="light"] .section-meta{color:#526078!important}
+html[data-theme="light"] .principles article,html[data-theme="light"] .tool-card,html[data-theme="light"] .project-breakdown{background:#fff!important;border-color:#dce2ee!important}
+html[data-theme="light"] .principles h3,html[data-theme="light"] .breakdown-steps strong{color:#172033!important}
+html[data-theme="light"] .breakdown-steps small,html[data-theme="light"] .breakdown-footnote{color:#526078!important}
+html[data-theme="light"] .nav-links a:hover{color:#5140a5!important}
