@@ -1,4 +1,4 @@
-/* NEXORA institutional redesign — shared design system */
+/* MATHEMATICS IN ACTION institutional redesign — shared design system */
 :root{--bg:#070d1b;--panel:#0e1a30;--panel2:#132541;--ink:#edf5ff;--muted:#a9bad0;--line:#263b59;--lime:#61d9ff;--cyan:#8d83ff;--violet:#8d83ff;--display:'Manrope',sans-serif;--body:'Inter',sans-serif}
 html{scroll-padding-top:100px}
 body{background:#070d1b!important;color:#edf5ff!important}
@@ -9,7 +9,7 @@ body{background:#070d1b!important;color:#edf5ff!important}
 .institutional-nav{display:flex;align-items:center;gap:clamp(10px,1.4vw,22px)}
 .institutional-nav>a,.institutional-group>button{font:700 9px var(--body);letter-spacing:.1em;color:#b8c9df;text-decoration:none;background:none;border:0;padding:12px 0;cursor:pointer;white-space:nowrap;transition:.2s}
 .institutional-nav>a:hover,.institutional-group>button:hover,.institutional-nav a.active{color:#70dcff}
-.institutional-nav .nav-nexora{color:#a99aff}
+.institutional-nav .nav-math-action{color:#a99aff}
 .institutional-nav .nav-contact{padding:11px 15px;border:1px solid #54caff66;border-radius:7px;color:#75dcff}
 .institutional-group{position:relative}
 .institutional-group>button span{color:#70dcff;margin-left:4px}
