@@ -50,3 +50,38 @@ html[data-theme="light"] article,html[data-theme="light"] .card,html[data-theme=
   .project-visual{min-height:290px!important}
   .breakdown-steps{grid-template-columns:1fr 1fr!important}
 }
+
+
+/* VISIBILITY PASS — stronger contrast, type size and interactive affordances */
+:root{--site-bg:#080b14;--site-ink:#f7f9ff;--site-muted:#c4cadd;--site-line:#39445b;--site-accent:#54dcff}
+html,body{background:#080b14!important;color:#f7f9ff!important}
+body{font-size:16px!important}
+p,li,.about-text p,.work-heading>p,.project-info>p,.focus-copy p,.toolkit-intro,.technical-grid p,.specialization-card p,.service-card p,.delivery-step p,.journey-card p,.contact-grid p{color:#c4cadd!important;line-height:1.85!important}
+h1,h2,h3,h4,.section-title,.project-info h3,.principles h3,.focus-copy h3,.contact h2{color:#fbfcff!important}
+.section-meta,.project-no,.eyebrow,.breakdown-heading,.service-card>span,.specialization-card>span{color:#67ddff!important;opacity:1!important}
+.site-header{background:rgba(8,11,20,.98)!important;border-bottom:1px solid #3a465e!important;backdrop-filter:blur(16px)!important}
+.brand{color:#fff!important;font-size:clamp(19px,2vw,24px)!important}
+.nav-home,.nav-group-trigger{color:#f3f6ff!important;font-size:12px!important;font-weight:800!important}
+.nav-home:hover,.nav-group-trigger:hover,.nav-dropdown a:hover{color:#65e3ff!important}
+.nav-dropdown{background:#121a2b!important;border-color:#42516c!important}
+.nav-dropdown a{color:#edf4ff!important;font-size:12px!important}
+.button,.button-lime,.text-link,.project-links a{font-weight:800!important}
+.project-info,.principles article,.service-card,.specialization-card,.tool-card,.journey-card,.project-breakdown,.technical-notes,.technical-grid article{border:1px solid #394a67!important;box-shadow:0 10px 28px #0003}
+.principles article,.service-card,.specialization-card,.tool-card,.project-breakdown,.technical-notes,.technical-grid article,.journey-card{background:#121a2b!important}
+.principles article p,.service-card p,.specialization-card p,.tool-card p,.breakdown-steps small,.breakdown-footnote,.level-disclaimer{color:#c7d2e5!important}
+.project-links a,.contact-side a,.text-link{color:#75e5ff!important;text-decoration-thickness:1px;text-underline-offset:4px}
+a:focus-visible,button:focus-visible{outline:3px solid #70e5ff!important;outline-offset:4px!important}
+button,.nav-home,.nav-group-trigger,.nav-dropdown a,.project-links a,.contact-side a{min-height:42px}
+@media(max-width:760px){
+  body{font-size:16px!important}
+  .section-pad{padding:68px 20px!important}
+  .section-title{font-size:clamp(32px,8vw,44px)!important;line-height:1.13!important}
+  .about-text p,.work-heading>p,.project-info>p,.service-card p,.specialization-card p,.journey-card p,.contact-grid p{font-size:15px!important;line-height:1.85!important;color:#d0d8e8!important}
+  .section-meta{font-size:11px!important;letter-spacing:1.2px!important}
+  .nav-links>a,.nav-group-trigger{font-size:14px!important;min-height:48px!important;padding:13px 14px!important}
+  .nav-dropdown a{font-size:13px!important;min-height:44px!important}
+  .project-info h3,.service-card h3,.specialization-card h4{font-size:21px!important;line-height:1.3!important}
+  .tags span{font-size:10px!important}
+  .project-links{display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:8px!important}
+  .project-links a{font-size:12px!important;padding:8px 0!important}
+}
