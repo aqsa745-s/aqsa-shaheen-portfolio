@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Aqsa Shaheen — AI-Powered Data &amp; Solutions Engineer building practical business solutions with data, mathematics and AI.">
-<meta name="theme-color" content="#08090d">
+<meta name="theme-color" content="#101712">
 <meta property="og:title" content="Aqsa Shaheen — AI-Powered Data & Solutions Engineer">
 <meta property="og:description" content="Mathematics-led data analysis, practical machine learning and digital solutions.">
 <title>Aqsa Shaheen | AI, Data & Decision Solutions</title>
@@ -12,6 +12,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+
+
 <link rel="stylesheet" href="site-theme.css"><script src="theme.js" defer></script></head>
 <body>
 <div class="scroll-progress" id="scrollProgress"></div>
@@ -33,6 +35,7 @@
     </div></div>
     <a class="nav-home" href="index.html#contact">CONTACT</a>
   </nav>
+  
 </header>
 <main id="top">
 <section class="hero">
@@ -86,3 +89,113 @@
       <div class="technical-notes">
         <div class="breakdown-heading"><span>METHODS & MATHEMATICAL JUSTIFICATION</span><span>CLUSTERING ≠ RISK SCORING</span></div>
         <div class="evidence-grid" aria-label="Saved inventory analysis output">
+          <div><strong>9,994</strong><span>clean transaction rows</span></div>
+          <div><strong>1,862</strong><span>unique products analysed</span></div>
+          <div><strong>48</strong><span>monthly periods</span></div>
+          <div><strong>0.389</strong><span>K-Means silhouette score</span></div>
+        </div>
+        <p class="evidence-note">Saved analysis snapshot: 228 High Risk, 1,451 Medium Risk and 183 Low Risk products. These are relative screening groups from the sample dataset, not observed stockout cases. The silhouette score indicates moderate separation in this run; it does not prove business usefulness or select the optimal K by itself.</p>
+        <div class="technical-grid">
+          <article><h4>01 / K-MEANS: CURRENT PIPELINE</h4><p>Products are represented using Average Demand Interval (ADI) and squared coefficient of variation (CV²). The current pipeline applies log1p transformation, then StandardScaler, before K-Means. It currently uses up to three clusters (k = min(3, number of products − 1)), random_state = 27 and 15 initializations.</p><p><strong>Why scale?</strong> ADI and CV² can have different ranges. Standardization prevents a feature's numeric scale from dominating Euclidean distance.</p></article>
+          <article><h4>02 / HOW TO SELECT K</h4><p>The current prototype reports a Silhouette Score. The next validation step is to compare candidate K values using the Elbow curve (within-cluster sum of squares) and Silhouette Score, then inspect whether the resulting groups are interpretable and stable.</p><p><strong>Additional metrics to report:</strong> Davies–Bouldin Index (lower is better) and Calinski–Harabasz Index (higher is generally better). No single metric should decide K alone.</p></article>
+          <article><h4>03 / RISK SCORE: CURRENT RULE</h4><p>Risk Score = 0.35 × ADI percentile + 0.45 × CV² percentile + 0.20 × Sales percentile. Current project bands are Low: below 34; Medium: 34 to below 67; High: 67 or above.</p><p>These are relative, project-defined screening thresholds—not measured stockout probabilities. Their operational use requires calibration against real stockout history, lead times, service targets and inventory costs.</p></article>
+          <article><h4>04 / ABC–XYZ COMPARISON</h4><p>ABC ranks products by cumulative sales value: A up to 80%, B up to 95%, and C the remainder. XYZ groups demand variability: X up to CV 0.5, Y up to 1.0, and Z above 1.0 in the current implementation.</p><p>K-Means discovers groups from scaled ADI and CV²; ABC ranks economic contribution and XYZ groups variability using fixed rules. Compare the resulting product assignments, business meaning and stability—not just cluster numbers.</p></article>
+        </div>
+        <p class="evidence-note">Current category-level ABC–XYZ output: Technology = A–Y (36.4% sales share), Furniture = A–Y (32.3%), and Office Supplies = C–Y (31.3%). This is the category-level result in the saved CSV; product-level assignments are available in the downloadable analysis outputs.</p>
+        <p class="technical-footnote">ADI = number of observed periods ÷ number of non-zero demand periods. CV² = (standard deviation of non-zero demand ÷ mean non-zero demand)². Cluster IDs are arbitrary labels and do not mean Low, Medium or High risk. Saved output metrics should be regenerated after changes to the dataset or analysis pipeline.</p>
+      </div>
+    </div>
+  </article>
+  <article class="project project-reverse">
+    <div class="project-visual banking-visual"><div class="visual-top"><span>CASE 002 / ANALYTICS PROJECT</span><span>PAYMENT DATA</span></div><div class="bank-title">Digital<br><em>behaviour.</em></div><div class="bank-orbit"><span>PK</span><i></i><b></b></div><div class="bank-stats"><div><strong>DATA</strong><small>Explore patterns</small></div><div><strong>VISUALS</strong><small>Reveal trends</small></div><div><strong>INSIGHT</strong><small>Tell the story</small></div></div><div class="visual-bottom"><span>PAKISTAN DIGITAL BANKING ANALYTICS</span><span>INTERACTIVE ANALYTICS</span></div></div>
+    <div class="project-info"><div class="project-no">02 — DATA ANALYTICS / INTERACTIVE PROJECT</div><h3>Pakistan Digital Banking & Payment Analytics</h3><p>An interactive Streamlit dashboard for exploring Pakistan's digital banking and payment indicators from 2007–2025. The recorded demo shows headline mobile and internet banking indicators, digital banking growth charts, mobile-user engagement, a machine-learning forecasting section, business insights and dataset information. The dashboard includes 8,512 records across 112 series.</p><div class="tags"><span>PYTHON</span><span>PANDAS</span><span>STREAMLIT</span><span>DATA VISUALIZATION</span><span>LINEAR REGRESSION</span></div><div class="project-breakdown compact-breakdown"><div class="breakdown-heading"><span>PROJECT SNAPSHOT</span><span>01 — 04</span></div><div class="breakdown-steps"><div><b>01</b><strong>Problem</strong><small>Understand digital payment patterns</small></div><div><b>02</b><strong>Approach</strong><small>Explore indicators, compare trends and evaluate forecasts</small></div><div><b>03</b><strong>Technology</strong><small>Python · Pandas · Streamlit</small></div><div><b>04</b><strong>Result</strong><small>Interactive dashboard with trend analysis, forecast evaluation and business insights</small></div></div></div><div class="project-links"><a href="https://pakistan-digitalbanking.streamlit.app/" target="_blank" rel="noopener noreferrer">VIEW LIVE DASHBOARD ↗</a><a href="https://github.com/aqsa745-s/Pakistan-Digital_Banking_Analytics" target="_blank" rel="noopener noreferrer">VIEW PROJECT REPOSITORY ↗</a></div>
+      <div class="technical-notes">
+        <div class="breakdown-heading"><span>DATA SOURCES, DEFINITIONS & METHODS</span><span>DATA DOCUMENTATION</span></div>
+        <div class="evidence-grid" aria-label="Dashboard figures visible in the supplied screen recording">
+          <div><strong>8,512</strong><span>dataset records</span></div>
+          <div><strong>112</strong><span>banking indicator series</span></div>
+          <div><strong>2007–2025</strong><span>dataset period</span></div>
+          <div><strong>2026</strong><span>forecast horizon shown</span></div>
+        </div>
+        <p class="evidence-note">The screen recording shows the dashboard's headline indicators, growth and engagement charts, machine-learning forecast, business insights and dataset profile. The headline figures displayed include 27.18M mobile banking users, 15.68M internet banking users and 620.67M mobile transactions. Values are reproduced from the recorded dashboard view and should be interpreted with the source series' units and dates.</p>
+        <div class="technical-grid">
+          <article><h4>01 / DATASET PROFILE</h4><p>The repository contains <code>dataset.csv</code> with historical observations covering 2007–2025. The documented fields include Observation Date, Series Key, Series Name, Observation Value, Unit and Observation Status. The dashboard reads this local CSV file.</p><p><strong>Source transparency:</strong> the current project README does not identify the original publishing organization or provide a direct source URL. That attribution must be confirmed from the dataset metadata before the data is described as an official source.</p></article>
+          <article><h4>02 / INDICATORS & DEFINITIONS</h4><p>Mobile Banking Users and Internet Banking Users describe reported user counts. Mobile Banking Transactions is transaction volume; Mobile Banking Transaction Value is the corresponding monetary value. Always retain each series' unit and observation status when interpreting values.</p></article>
+          <article><h4>03 / DERIVED METRICS</h4><p>Transactions per User = Mobile Transactions ÷ Mobile Users. Average Transaction Value = Mobile Transaction Value ÷ Mobile Transaction Volume. Convert units consistently before dividing (for example, millions of transactions and PKR values).</p></article>
+          <article><h4>04 / FORECAST METHOD & PERFORMANCE</h4><p>The project documents Linear Regression: ŷ = β₀ + β₁t, where t is the time index. The final eight observations are used for testing. The recorded dashboard reports Baseline MAE 5.72M and Linear Regression MAE 3.37M; Baseline RMSE 6.62M and Linear Regression RMSE 3.96M. These recorded results show lower error for the displayed Linear Regression run than the displayed baseline.</p><p>The demo also displays 2026 quarterly mobile-banking-user forecasts of 21.12M, 21.67M, 22.22M and 22.77M. These are model estimates based on historical trend, not guaranteed outcomes. External drivers such as population, internet access, smartphone adoption and policy changes are not included in the current model.</p></article>
+        </div>
+        <p class="technical-footnote">Before treating findings as evidence, publish the original dataset publisher, source URL, access date, license/usage terms, record count and a complete data dictionary. These details should be taken from the actual source—not guessed.</p>
+      </div>
+    </div>
+  </article>
+  <article class="project project-third"><div class="third-index">03</div><div class="third-copy"><div class="project-no">03 — WEB DEVELOPMENT / FRONT-END PROTOTYPE</div><h3>Bank Account Opening Website</h3><p>A front-end learning project focused on presenting a structured account-opening journey and a clear user experience. This is a website prototype, not a live banking service.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JAVASCRIPT</span><span>WORK IN PROGRESS</span></div><div class="project-breakdown compact-breakdown"><div class="breakdown-heading"><span>PROJECT SNAPSHOT</span><span>01 — 04</span></div><div class="breakdown-steps"><div><b>01</b><strong>Problem</strong><small>Present an account-opening journey clearly</small></div><div><b>02</b><strong>Approach</strong><small>Build a structured front-end prototype</small></div><div><b>03</b><strong>Technology</strong><small>HTML · CSS · JavaScript</small></div><div><b>04</b><strong>Result</strong><small>Website prototype for user-flow demonstration</small></div></div></div></div><div class="third-arrow">↗</div></article>
+  <article class="project project-third"><div class="third-index">04</div><div class="third-copy"><div class="project-no">04 — CRYPTOGRAPHY / COLLABORATIVE PROJECT</div><h3>Cryptographic Algorithm Analysis & Comparison Lab</h3><p>A Flask-based cryptography lab that compares DES-CBC, AES-256-GCM and ChaCha20-Poly1305. The recorded interface lets users select algorithms, use reproducible sample inputs or upload a file (up to 4 MB), run repeated experiments, verify that decrypted data matches the original, inspect timing summaries, export results and explore frequency observations and algorithm parameters. Developed as a team project.</p><div class="tags"><span>PYTHON</span><span>FLASK</span><span>PYCRYPTODOME</span><span>CHART.JS</span><span>PANDAS</span><span>PYTEST</span></div><div class="project-links"><a href="https://cryptographic-algorithm-comparison.vercel.app/" target="_blank" rel="noopener noreferrer">VIEW LIVE DEMO ↗</a><a href="https://github.com/aqsa745-s/Cryptographic-Algorithm-Comparison-Lab-" target="_blank" rel="noopener noreferrer">SOURCE CODE ↗</a></div><div class="project-breakdown compact-breakdown"><div class="breakdown-heading"><span>PROJECT SNAPSHOT</span><span>01 — 04</span></div><div class="breakdown-steps"><div><b>01</b><strong>Problem</strong><small>Compare encryption methods and performance</small></div><div><b>02</b><strong>Approach</strong><small>Run encryption, decryption and timing tests</small></div><div><b>03</b><strong>Technology</strong><small>Python · Flask · PyCryptodome · Chart.js</small></div><div><b>04</b><strong>Result</strong><small>Interactive comparison and exportable results</small></div></div>
+      <div class="technical-notes">
+        <div class="breakdown-heading"><span>MATHEMATICAL FOUNDATIONS & SECURITY LIMITATIONS</span><span>CRYPTOGRAPHY NOTES</span></div>
+        <div class="technical-grid">
+          <article><h4>01 / DES-CBC — HISTORICAL BASELINE</h4><p>DES is a 16-round Feistel block cipher. Each round expands and mixes the right half with a round key, applies S-box substitutions and permutes the result. Its effective key is only 56 bits, which is too small against modern brute-force capability. CBC chains each plaintext block with the previous ciphertext block before encryption.</p><p><strong>Limitation:</strong> DES is obsolete; CBC by itself does not authenticate ciphertext and requires correct padding plus a separate integrity mechanism.</p></article>
+          <article><h4>02 / AES-256-GCM — AUTHENTICATED ENCRYPTION</h4><p>AES is a substitution–permutation block cipher operating on a 128-bit state. AES-256 uses a 256-bit key and 14 rounds of transformations, including SubBytes, ShiftRows, MixColumns (except the final round) and AddRoundKey. GCM adds counter-mode encryption and an authentication tag.</p><p><strong>Critical rule:</strong> never reuse a nonce with the same key. Authentication failure must cause decryption to be rejected.</p></article>
+          <article><h4>03 / CHACHA20-POLY1305</h4><p>ChaCha20 is a stream cipher built from add-rotate-XOR (ARX) operations on 32-bit words, arranged in 20 rounds. Poly1305 computes a message authentication tag using arithmetic modulo 2¹³⁰ − 5. Together they provide authenticated encryption with associated data (AEAD).</p><p><strong>Critical rule:</strong> never reuse a nonce with the same key; verify the authentication tag before accepting plaintext.</p></article>
+          <article><h4>04 / FAIR COMPARISON & LIMITS</h4><p>The lab measures setup and cipher-operation time separately, repeats trials and summarizes median and spread. DES-CBC is not security-equivalent to the two AEAD schemes, so performance numbers are measurements of these implementations under recorded conditions—not a universal security or speed ranking.</p><p>Timing depends on hardware, operating system, Python and library versions, input size and background load. Frequency and avalanche observations do not prove resistance to cryptanalysis.</p></article>
+        </div>
+        <p class="evidence-note">Evidence available in the repository: supplied historical experiment summaries contain 18 algorithm-summary records with successful round-trip checks (all_correct=True). The package also includes automated tests. A fresh test-run screenshot or terminal log is not currently included, so no new test execution is claimed here.</p>
+        <p class="technical-footnote">Use DES-CBC only as an educational historical comparison. For real systems, select a modern authenticated-encryption construction, manage keys securely, use unique nonces, and follow vetted library guidance. This project is an educational prototype, not a production security product.</p>
+      </div>
+    </div></div><div class="third-arrow">↗</div></article>
+  <div class="all-work"><span>MORE PROJECTS & CODE</span><a href="https://github.com/aqsa745-s" target="_blank" rel="noopener noreferrer">EXPLORE ALL PROJECTS ON GITHUB ↗</a></div>
+</section>
+<section class="toolkit section-pad" id="toolkit">
+  <div class="section-meta"><span>04 / SKILLS &amp; TOOLKIT</span><span>TOOLS ARE A MEANS, NOT THE GOAL</span></div>
+  <h2 class="section-title">A practical <em>toolkit.</em></h2>
+  <p class="toolkit-intro">Core areas across analytics, data science, machine learning, programming, SQL and web development. Tools listed reflect hands-on practice and current project exposure.</p>
+  <div class="tool-grid">
+    <article class="tool-card"><span class="tool-number">01</span><div class="tool-icon">⌘</div><h3>Data Analytics</h3><p>Excel · Python · Pandas · NumPy · SQL · Data Cleaning · Exploratory Data Analysis · Charts &amp; Dashboards</p><div class="tool-level"><span>HANDS-ON PRACTICE &amp; PROJECTS</span></div></article>
+    <article class="tool-card"><span class="tool-number">02</span><div class="tool-icon">◫</div><h3>Data Science</h3><p>Data Preparation · Statistical Analysis · Feature Engineering · Data Visualization · Forecasting Fundamentals</p><div class="tool-level"><span>FOUNDATIONS &amp; PROJECT WORK</span></div></article>
+    <article class="tool-card"><span class="tool-number">03</span><div class="tool-icon">✳</div><h3>Machine Learning &amp; AI</h3><p>Scikit-learn · K-Means Clustering · Isolation Forest · Model Evaluation Basics · Generative AI Concepts</p><div class="tool-level"><span>INTRODUCTORY MODEL PROJECTS</span></div></article>
+    <article class="tool-card"><span class="tool-number">04</span><div class="tool-icon">⌨</div><h3>Programming &amp; SQL</h3><p>Python · SQL Queries · Database Fundamentals · JavaScript Basics · APIs &amp; JSON · Git &amp; GitHub</p><div class="tool-level"><span>CODING PRACTICE &amp; PROJECTS</span></div></article>
+    <article class="tool-card"><span class="tool-number">05</span><div class="tool-icon">▧</div><h3>Web Development</h3><p>HTML · CSS · JavaScript · Responsive Layouts · Streamlit · Basic Web Applications</p><div class="tool-level"><span>WEBSITE &amp; APP PROTOTYPES</span></div></article>
+    <article class="tool-card"><span class="tool-number">06</span><div class="tool-icon">∑</div><h3>Mathematics &amp; Statistics</h3><p>Probability · Descriptive Statistics · Linear Algebra Foundations · Logical Reasoning · Optimization Concepts</p><div class="tool-level"><span>MATHEMATICAL FOUNDATION</span></div></article>
+  </div>
+  <div class="workflow-heading"><p class="eyebrow">HOW I THINK &amp; WORK</p><h3>From a clear question to a <em>useful solution.</em></h3><p>My five-step approach connects mathematical thinking, data analysis and practical delivery.</p></div>
+  <div class="workflow-grid">
+    <article class="workflow-card"><span>01 / THINK</span><h3>Understand the problem</h3><p>Clarify the real need, ask useful questions and break a complex challenge into manageable parts.</p></article>
+    <article class="workflow-card"><span>02 / ANALYZE</span><h3>Find evidence</h3><p>Use data, mathematics and statistics to discover patterns, test assumptions and support decisions.</p></article>
+    <article class="workflow-card"><span>03 / BUILD</span><h3>Create a solution</h3><p>Apply suitable programming, analytics, AI and software tools to develop a practical approach.</p></article>
+    <article class="workflow-card"><span>04 / VERIFY</span><h3>Check reliability</h3><p>Evaluate accuracy, test edge cases and consider security, limitations and responsible use.</p></article>
+    <article class="workflow-card"><span>05 / DELIVER</span><h3>Make it useful</h3><p>Present a working output, explain the results and connect the solution to measurable business value.</p></article>
+  </div>
+  <div class="specialization-block">
+    <div class="workflow-heading"><p class="eyebrow">POTENTIAL SPECIALIZATION</p><h3>Three connected areas for <em>deeper study.</em></h3><p>These directions reflect the feedback on my current projects. They are areas of focused learning and development, not claims of advanced expertise.</p></div>
+    <div class="specialization-grid">
+      <article class="specialization-card"><span>01 / UNSUPERVISED ML</span><h4>Unsupervised Machine Learning</h4><p>K-Means clustering, feature scaling, cluster selection, validation metrics and interpretable segmentation.</p></article>
+      <article class="specialization-card"><span>02 / FINANCIAL DATA</span><h4>Banking Analytics</h4><p>Digital banking indicators, payment activity, data provenance, financial trends and evidence-based reporting.</p></article>
+      <article class="specialization-card"><span>03 / MATHEMATICS + SECURITY</span><h4>Mathematical Cryptography</h4><p>Encryption structures, modular arithmetic, authenticated encryption, algorithm comparison and security limitations.</p></article>
+    </div>
+  </div>
+  <p class="level-disclaimer">Skill descriptions reflect current learning and project exposure, not formal proficiency ratings. Advanced topics are learning goals, not services currently claimed.</p>
+</section>
+<section class="services section-pad" id="services"><div class="section-meta"><span>05 / COLLABORATION</span><span>AREAS OF PRACTICAL SUPPORT</span></div><div class="work-heading"><h2 class="section-title">Small scopes.<br><em>Clear outcomes.</em></h2><p>I am open to well-defined junior-level tasks and collaborations that match my current project experience. I agree on the scope, assumptions and deliverables before starting.</p></div><div class="service-grid">
+<article class="service-card"><span>01 / DATA ANALYSIS</span><h3>Data Analysis &amp; Reporting</h3><p>Clean datasets, explore patterns, calculate key metrics and prepare clear charts, summaries and business reports.</p><small>EXCEL · PYTHON · PANDAS · POWER BI BASICS</small></article>
+<article class="service-card"><span>02 / MACHINE LEARNING</span><h3>ML Model Prototypes</h3><p>Build small learning or proof-of-concept models for clustering, classification or forecasting, then explain their results and limitations.</p><small>PYTHON · PANDAS · SCIKIT-LEARN</small></article>
+<article class="service-card"><span>03 / WEB DEVELOPMENT</span><h3>Website Development</h3><p>Create simple responsive websites and front-end prototypes for portfolios, business information and basic user workflows.</p><small>HTML · CSS · JAVASCRIPT</small></article>
+<article class="service-card"><span>04 / SQL &amp; DATABASES</span><h3>SQL Query Support</h3><p>Write basic SQL queries to filter, organize, join and summarize data in relational databases.</p><small>SQL · DATABASE FUNDAMENTALS</small></article>
+<article class="service-card"><span>05 / PROGRAMMING</span><h3>Python Coding &amp; Automation</h3><p>Develop small Python scripts for data handling, repetitive tasks and simple workflow improvements.</p><small>PYTHON · PANDAS · BASIC APIS</small></article>
+</div>
+<div class="delivery-heading"><p class="eyebrow">MY DELIVERY APPROACH</p><h3>How I turn work into <em>business value.</em></h3></div>
+<div class="delivery-flow">
+  <article class="delivery-step"><b>01</b><div><h4>Think</h4><p>Agree on the problem, expected outcome and success criteria.</p></div></article>
+  <article class="delivery-step"><b>02</b><div><h4>Analyze</h4><p>Review the available data, assumptions and mathematical evidence.</p></div></article>
+  <article class="delivery-step"><b>03</b><div><h4>Build</h4><p>Develop a scoped analysis, model, dashboard or software prototype.</p></div></article>
+  <article class="delivery-step"><b>04</b><div><h4>Verify</h4><p>Test outputs, check limitations and improve reliability before handover.</p></div></article>
+  <article class="delivery-step"><b>05</b><div><h4>Deliver</h4><p>Share the working result, explain how to use it and identify its practical value.</p></div></article>
+</div>
+<p class="level-disclaimer">Services are offered for clearly scoped tasks and small projects that match my demonstrated skills. Complex production systems, advanced ML consulting and enterprise deployments are outside the current scope.</p></section><section class="journey section-pad" id="experience">
+  <div class="section-meta"><span>06 / EXPERIENCE</span><span>BUSINESS CONTEXT → DATA SOLUTIONS</span></div>
+  <div class="journey-layout"><h2 class="section-title">Grounded in<br><em>the real world.</em></h2><div class="journey-card"><div class="journey-mark">BOP<span>↗</span></div><div><span class="project-no">PROFESSIONAL EXPERIENCE</span><h3>Bank of Punjab</h3><p>Customer service & banking operations — exposure to account-opening processes, documentation and customer handling.</p><span class="journey-caption">BANKING EXPERIENCE</span></div></div></div>
+</section>
+<section class="contact section-pad" id="contact"><div class="contact-grid"><div><div class="section-meta"><span>07 / CONTACT</span><span>YOUR TURN</span></div><h2>Have a useful<br>challenge? <em>Let's talk.</em></h2><p>I welcome thoughtful conversations about internships, collaborative projects and clearly scoped junior opportunities across data, analytics and digital solutions.</p><a class="button button-lime" href="mailto:aqsashaheen745@gmail.com">START A CONVERSATION ↗</a></div><div class="contact-side"><span class="contact-big">Aqsa Shaheen</span><a href="mailto:aqsashaheen745@gmail.com">AQSA SHAHEEN ↗<small>EMAIL</small></a><a href="https://www.linkedin.com/in/aqsa-shaheen-9600b03b6" target="_blank" rel="noopener noreferrer">LINKEDIN ↗<small>LET'S CONNECT</small></a><a href="https://github.com/aqsa745-s" target="_blank" rel="noopener noreferrer">GITHUB ↗<small>CODE & PROJECTS</small></a><span class="location">BASED IN PAKISTAN</span></div></div></section>
+</main>
+<footer class="footer"><a class="brand" href="#top">Aqsa Shaheen</a><span>THINK CLEAR. BUILD WITH PURPOSE.</span><span>© <span id="year"></span> AQSA SHAHEEN</span><a href="#top">BACK TO TOP ↑</a></footer>
+<script src="script.js"></script>
+</body>
+</html>
