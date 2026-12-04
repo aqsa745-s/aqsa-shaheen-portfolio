@@ -1,0 +1,70 @@
+/* NEXORA institutional redesign — shared design system */
+:root{--bg:#070d1b;--panel:#0e1a30;--panel2:#132541;--ink:#edf5ff;--muted:#a9bad0;--line:#263b59;--lime:#61d9ff;--cyan:#8d83ff;--violet:#8d83ff;--display:'Manrope',sans-serif;--body:'Inter',sans-serif}
+html{scroll-padding-top:100px}
+body{background:#070d1b!important;color:#edf5ff!important}
+.institutional-header{height:auto;min-height:82px;padding:13px clamp(18px,4vw,64px);display:flex;align-items:center;justify-content:space-between;gap:24px;position:sticky;top:0;z-index:1000;background:rgba(5,12,27,.88);backdrop-filter:blur(22px);border-bottom:1px solid rgba(96,180,255,.18);box-shadow:0 12px 40px #02081755}
+.institutional-brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#f5f9ff;font:800 13px var(--display);letter-spacing:.09em;white-space:nowrap}
+.institutional-brand small{display:block;margin-top:5px;color:#7f9bbd;font:600 8px var(--body);letter-spacing:.16em}
+.brand-mark{width:39px;height:39px;display:grid;place-items:center;border:1px solid #5dcaff88;border-radius:12px;color:#70dcff;background:linear-gradient(145deg,#16375b,#111b35);box-shadow:0 0 28px #39baff22;font:800 12px var(--display)}
+.institutional-nav{display:flex;align-items:center;gap:clamp(10px,1.4vw,22px)}
+.institutional-nav>a,.institutional-group>button{font:700 9px var(--body);letter-spacing:.1em;color:#b8c9df;text-decoration:none;background:none;border:0;padding:12px 0;cursor:pointer;white-space:nowrap;transition:.2s}
+.institutional-nav>a:hover,.institutional-group>button:hover,.institutional-nav a.active{color:#70dcff}
+.institutional-nav .nav-nexora{color:#a99aff}
+.institutional-nav .nav-contact{padding:11px 15px;border:1px solid #54caff66;border-radius:7px;color:#75dcff}
+.institutional-group{position:relative}
+.institutional-group>button span{color:#70dcff;margin-left:4px}
+.institutional-dropdown{display:none;position:absolute;top:100%;left:-18px;min-width:230px;padding:10px;background:#0b1830;border:1px solid #29496d;border-radius:12px;box-shadow:0 20px 55px #0009}
+.institutional-group.open .institutional-dropdown{display:grid}
+.institutional-dropdown a{padding:11px 12px;border-radius:7px;color:#b9cce3;text-decoration:none;font:700 9px var(--body);letter-spacing:.07em}
+.institutional-dropdown a:hover{background:#142c4b;color:#70dcff}
+.institutional-menu{display:none;background:transparent;border:1px solid #29496d;border-radius:8px;padding:10px}
+.institutional-menu span{display:block;width:19px;height:2px;background:#a9dcff;margin:4px}
+body>header:not(.institutional-header),body>.site-header:not(.institutional-header),body>.top{display:none!important}
+.hero{background:radial-gradient(ellipse at 78% 38%,#162e59 0%,#0b1730 38%,#070d1b 75%)!important}
+.hero:before{background:radial-gradient(circle,#2566a955,#5542b633 48%,transparent 72%)!important}
+.hero-grid-bg{opacity:.34!important;background-image:linear-gradient(#8fcaff0c 1px,transparent 1px),linear-gradient(90deg,#8fcaff0c 1px,transparent 1px)!important}
+.hero h1 em,.section-title em,.contact h2 em{color:#76dfff!important;text-shadow:0 0 30px #3bbcff2c}
+.button-lime{background:linear-gradient(110deg,#4bc9ff,#8d83ff)!important;color:#071326!important;border:0!important}
+.availability{color:#83dcff!important}.availability b{background:#72dcff!important;box-shadow:0 0 12px #72dcff!important}
+.hero-art{background:radial-gradient(circle at 50% 48%,#173d69 0,#111d3c 48%,#0a1227 78%)!important;border-color:#4c9bd866!important}
+.orbit{border-color:#65d8ff55!important}.core{background:#12284a!important;border-color:#65d8ff!important;box-shadow:0 0 55px #31aaff44!important}
+.core b,.orbit-word{color:#83ddff!important}.ticker{background:#0d1a30!important;border-color:#284363!important}
+.ticker-track{color:#8acfff!important}.ticker i{color:#9a8dff!important}
+.project-visual,.journey-card,.tool-card{border-color:#29415f!important}
+.project-links a{color:#72d9ff!important}
+.section-pad{border-color:#203650!important}
+.section-meta,.project-no,.tags{color:#83b9e5!important}
+.innovation-section{padding:90px 5.5vw;background:linear-gradient(180deg,#09152a,#0a1427 65%,#070d1b);border-top:1px solid #203a5a;border-bottom:1px solid #203a5a}
+.innovation-wrap{max-width:1450px;margin:auto}
+.innovation-heading{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:34px}
+.innovation-heading h2{font:700 clamp(34px,5vw,62px)/1.02 var(--display);letter-spacing:-.06em;margin:12px 0;color:#f1f7ff}
+.innovation-heading h2 em{font-style:normal;color:#78dfff}
+.innovation-heading p{max-width:470px;color:#a9bad0;line-height:1.8;font-size:14px}
+.department-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:13px}
+.department-card{position:relative;min-height:225px;padding:23px 19px;background:linear-gradient(150deg,#122541dd,#0b172b);border:1px solid #294b70;border-radius:15px;text-decoration:none;overflow:hidden;transition:transform .28s,border-color .28s,box-shadow .28s}
+.department-card:before{content:"";position:absolute;width:150px;height:150px;border-radius:50%;right:-75px;top:-75px;background:#47bfff22;filter:blur(5px)}
+.department-card:hover{transform:translateY(-7px);border-color:#64d5ff;box-shadow:0 20px 55px #0006}
+.department-card .dept-no{font:700 10px var(--body);color:#72d7ff;letter-spacing:.14em}
+.department-card .dept-icon{font-size:28px;display:block;margin:25px 0 18px;filter:drop-shadow(0 0 15px #57c9ff66)}
+.department-card h3{font:700 17px/1.25 var(--display);color:#f0f7ff;margin:0 0 9px}
+.department-card p{font:400 12px/1.65 var(--body);color:#a8bbd2;margin:0}
+.department-card .dept-arrow{position:absolute;right:18px;bottom:18px;color:#79dfff}
+.nexora-feature{display:grid;grid-template-columns:1fr .9fr;gap:40px;align-items:center;padding:38px;border:1px solid #3b5d8b;border-radius:22px;background:radial-gradient(ellipse at 85% 50%,#34307066,transparent 48%),linear-gradient(130deg,#112b4b,#0c1831);overflow:hidden}
+.nexora-feature h2{font:800 clamp(38px,5vw,66px)/.98 var(--display);letter-spacing:-.07em;margin:14px 0}
+.nexora-feature h2 em{font-style:normal;color:#9c92ff}
+.nexora-feature p{max-width:600px;color:#b4c5dc;line-height:1.8}
+.nexora-visual{height:260px;position:relative;display:grid;place-items:center}
+.nexora-visual:before,.nexora-visual:after{content:"";position:absolute;width:220px;height:220px;border:1px solid #75cfff66;border-radius:50%;transform:rotateX(68deg);box-shadow:0 0 35px #3abfff22}
+.nexora-visual:after{width:170px;height:170px;transform:rotateY(65deg) rotateX(68deg);border-color:#9a8cff88}
+.nexora-core{width:105px;height:105px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#65dcff,#5146a7 65%,#142a4a);box-shadow:0 0 55px #6a85ff88;font:800 17px var(--display);color:white;z-index:1}
+.nexora-link{display:inline-flex;margin-top:15px;padding:13px 18px;border-radius:7px;background:linear-gradient(100deg,#55cfff,#9386ff);color:#071326;text-decoration:none;font:800 10px var(--body);letter-spacing:.1em}
+.impact-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px}
+.impact-tile{padding:22px;border:1px solid #263f60;border-radius:12px;background:#0d1b31}
+.impact-tile b{display:block;color:#7bdcff;font:700 26px var(--display);margin-bottom:6px}
+.impact-tile span{font:600 10px var(--body);letter-spacing:.1em;color:#9fb4cd}
+.globe-canvas{position:absolute;inset:0;width:100%;height:100%;z-index:0}
+.hero-art>*:not(.globe-canvas){z-index:1}
+@media(max-width:1100px){.institutional-nav{gap:10px}.institutional-nav>a,.institutional-group>button{font-size:8px}.department-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:780px){.institutional-header{min-height:72px}.institutional-menu{display:block}.institutional-nav{display:none;position:absolute;top:100%;left:0;right:0;padding:14px 20px 22px;background:#08152b;border-bottom:1px solid #29496d;align-items:stretch;flex-direction:column;gap:3px;max-height:78vh;overflow:auto}.institutional-nav.open{display:flex}.institutional-nav>a,.institutional-group>button{display:block;width:100%;text-align:left;padding:13px 10px;font-size:10px}.institutional-dropdown{position:static;box-shadow:none;margin:0 0 8px 10px;min-width:0}.innovation-heading{display:block}.department-grid{grid-template-columns:repeat(2,1fr)}.nexora-feature{grid-template-columns:1fr;padding:25px}.nexora-visual{height:220px}.impact-strip{grid-template-columns:1fr}.hero-main{grid-template-columns:1fr}.hero-art{min-height:330px;height:350px}}
+@media(max-width:480px){.institutional-brand{font-size:11px}.brand-mark{width:34px;height:34px}.department-grid{grid-template-columns:1fr}.department-card{min-height:180px}.innovation-section{padding:65px 20px}.hero-topline{font-size:8px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}

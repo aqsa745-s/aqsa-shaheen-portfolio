@@ -21,7 +21,16 @@ main{max-width:1120px;margin:auto;padding:60px 6vw 90px}.back,.eyebrow,.tag,.met
   header.site-header .menu-toggle, header.site-header .header-note { display:none!important; }
 }
 </style>
-<link rel="stylesheet" href="site-theme.css"><script src="theme.js" defer></script></head><body>
+<link rel="stylesheet" href="site-theme.css"><script src="theme.js" defer></script><link rel="stylesheet" href="institutional.css"></head><body><header class="institutional-header">
+  <a class="institutional-brand" href="index.html#top"><span class="brand-mark">AS</span><span>AQSA SHAHEEN<small>RESEARCH · DATA · INNOVATION</small></span></a>
+  <button class="institutional-menu" id="institutionalMenu" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+  <nav class="institutional-nav" id="institutionalNav" aria-label="Main navigation">
+    <a href="index.html#top">HOME</a><a href="index.html#about">ABOUT</a>
+    <div class="institutional-group"><button type="button" aria-expanded="false">DEPARTMENTS <span>⌄</span></button><div class="institutional-dropdown"><a href="departments.html">ALL DEPARTMENTS</a><a href="machine-learning.html">AI & MACHINE LEARNING</a><a href="ml-landscape.html">DATA SCIENCE & RESEARCH</a><a href="optimization.html">MATHEMATICS & OPTIMIZATION</a><a href="interactive-labs.html">DIGITAL ENGINEERING LAB</a></div></div>
+    <div class="institutional-group"><button type="button" aria-expanded="false">RESEARCH <span>⌄</span></button><div class="institutional-dropdown"><a href="machine-learning.html">MACHINE LEARNING</a><a href="ml-landscape.html">ML LANDSCAPE</a><a href="optimization.html">OPTIMIZATION</a><a href="artifact-lab.html">ARTIFACT STUDIO</a></div></div>
+    <a href="nexora.html" class="nav-nexora">NEXORA ↗</a><a href="index.html#work">PROJECTS</a><a href="index.html#contact" class="nav-contact">CONTACT</a>
+  </nav>
+</header>
 <header class="site-header"><a class="brand" href="index.html#top">Aqsa Shaheen</a><span class="header-note">AI · DATA · MATHEMATICS</span><nav class="nav-links" aria-label="Main navigation"><a href="index.html#top">HOME</a><a href="index.html#about">ABOUT</a><a href="index.html#work">PROJECTS</a><a href="index.html#toolkit">SKILLS</a><a href="index.html#services">DELIVER</a><a href="index.html#experience">EXPERIENCE</a><a href="machine-learning.html">ML</a><a href="optimization.html">OPTIMIZATION</a><a class="active" href="artifact-lab.html">ARTIFACT</a><a href="ml-landscape.html">ML LANDSCAPE</a><a href="index.html#contact">CONTACT</a></nav></header>
 <main><a class="back" href="index.html#work">← BACK TO PORTFOLIO</a>
 <section class="hero"><div><p class="eyebrow">ARTIFACTS / INTERACTIVE TOOLS</p><h1>Explore.<br><em>Try. Decide.</em></h1><p class="lead">Simple tools that show how data and mathematics can help with everyday business decisions. Change the numbers, run the tools and understand the results.</p></div><div class="hero-panel"><small>DATA · MATHEMATICS · BUSINESS</small><strong>Understand the numbers.<br>Compare your options.<br><span style="color:var(--lime)">Make better decisions.</span></strong><small>LEARNING TOOLS / 2026</small></div></section>
@@ -72,4 +81,4 @@ const tabs=[...document.querySelectorAll('.tab')];function showTab(id){tabs.forE
 tabs.forEach(t=>t.addEventListener('click',()=>showTab(t.id)));document.querySelectorAll('[data-open-tab]').forEach(b=>b.addEventListener('click',()=>{showTab(b.dataset.openTab);window.scrollTo({top:document.querySelector('.tabs').offsetTop-90,behavior:'smooth'});}));
 $('runForecast').addEventListener('click',forecastRun);$('resetForecast').addEventListener('click',()=>{$('demandSeries').value='120, 128, 125, 140, 136, 150, 147, 158, 162, 155, 171, 178';$('forecastAlpha').value='.30';$('movingWindow').value='3';forecastRun();});
 $('rankSuppliers').addEventListener('click',supplierRun);$('resetSuppliers').addEventListener('click',()=>{const v={aPrice:520,aQuality:8.8,aLead:6,aReliability:94,aRisk:3,bPrice:495,bQuality:8.1,bLead:9,bReliability:97,bRisk:2,cPrice:550,cQuality:9.4,cLead:4,cReliability:91,cRisk:4,wPrice:.25,wQuality:.25,wLead:.20,wReliability:.20,wRisk:.10};Object.entries(v).forEach(([k,x])=>$(k).value=x);supplierRun();});forecastRun();supplierRun();
-</script></body></html>
+</script><script src="institutional.js"></script></body></html>
