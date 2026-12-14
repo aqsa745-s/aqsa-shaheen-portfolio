@@ -118,3 +118,15 @@ Exposure to customer service and banking operations, including account-opening p
 Project descriptions distinguish completed demonstrations, academic prototypes and work in development. Illustrative visuals are not presented as measured business outcomes.
 
 © 2026 Aqsa Shaheen
+
+
+## Interactive Machine Learning Studio (MATH 461)
+**Status:** Educational interactive lab / browser-based prototype
+
+A dedicated algorithm learning environment linked from the portfolio homepage. It currently covers 13 topics: k-Nearest Neighbours, Naive Bayes, Linear Regression, Logistic Regression, Support Vector Machine, Decision Tree, Random Forest, PCA, MDS, Isomap, LLE, k-Means and a Face Detection Pipeline.
+
+Each topic provides five distinct learning artifacts: an algorithm-specific parameter console, a 2D learning visualization, a rotatable 3D feature-space explorer, a numerical walkthrough and a real-world what-if scenario. Parameter changes update the teaching visualizations and explanatory output. These are deterministic educational simulations, not trained production models or measured customer outcomes.
+
+- **Open the studio:** https://aqsa-shaheen-portfolio.vercel.app/algorithm-studio.html
+- **Source:** https://github.com/aqsa745-s/aqsa-shaheen-portfolio/tree/immersive-ml-studio-upgrade
+- **Portfolio homepage:** https://aqsa-shaheen-portfolio.vercel.app/
